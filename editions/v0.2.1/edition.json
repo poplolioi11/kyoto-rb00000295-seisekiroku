@@ -1,0 +1,17 @@
+{
+  "title": "成蹟錄",
+  "series": "10.5281/zenodo.24404571",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24404825",
+  "source_zip_sha256": "cf101dff6f703839cce39f4b597827dc5d2022f601f4c54f81fe5270c75c11e3",
+  "source_document_sha256": "63372ca456cca404d2d4cf6281e8ea8549cee9bb2a67b41050ad6345f4c8bcec",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 1,
+  "pending": 0,
+  "units": 1431,
+  "pages": 75,
+  "characters": 19478
+}

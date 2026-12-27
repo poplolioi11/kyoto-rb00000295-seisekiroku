@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific version and its source witness."
+type: dataset
+title: "成蹟錄(1821 年序本,京都大學 セ/177) / Seisekiroku [Collected medical cases of Yoshimasu Nangai]: Transcription Dataset"
+version: "0.2.1"
+authors:
+  - family-names: "Chu"
+    given-names: "Chen-Yu"
+    orcid: "https://orcid.org/0009-0003-9738-6914"
+url: "https://doi.org/10.5281/zenodo.24404571"
